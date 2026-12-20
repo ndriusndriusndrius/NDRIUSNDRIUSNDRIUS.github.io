@@ -14,7 +14,7 @@
       <pubDate>Sun, 20 Dec 2026 15:29:32 +0200</pubDate>
       <guid>https://ndriusndriusndrius.github.io/posts/antras/</guid>
       <description>&lt;p&gt;Mano paveiksliukas:&lt;/p&gt;
-&lt;p&gt;![foto](/images/foto.jpg)&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;foto&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://ndriusndriusndrius.github.io/images/foto.jpg&#34;&gt;&lt;/p&gt;
 &lt;p&gt;Kodo pavyzdys:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;print(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;lbs!&amp;#34;&lt;/span&gt;)
